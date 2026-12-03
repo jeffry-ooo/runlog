@@ -1,16 +1,18 @@
 {
-  "timestamp": "2026-12-02T00:55:39Z",
+  "timestamp": "2026-12-03T03:21:52Z",
   "connectivity": {
     "ok": true,
     "detail": "200"
   },
-  "total_on_tredict": 162,
+  "total_on_tredict": 163,
   "skipped_non_running": 61,
   "already_known": 99,
   "pending_effort": 2,
-  "new_activities": [],
+  "new_activities": [
+    "tRUGsv8LjnwA5bp6z8FbtA"
+  ],
   "updated_activities": [],
   "errors": [],
-  "status": "pending_effort",
+  "status": "synced",
   "skipped_no_id": 0
 }
