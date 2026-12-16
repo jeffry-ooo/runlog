@@ -1,17 +1,18 @@
 {
-  "timestamp": "2026-12-16T02:08:06Z",
+  "timestamp": "2026-12-16T15:00:01Z",
   "connectivity": {
-    "ok": false,
-    "detail": "401"
+    "ok": true,
+    "detail": "200"
   },
-  "total_on_tredict": 0,
-  "skipped_non_running": 0,
-  "already_known": 0,
-  "pending_effort": 0,
-  "new_activities": [],
-  "updated_activities": [],
-  "errors": [
-    "API unreachable: 401"
+  "total_on_tredict": 171,
+  "skipped_non_running": 65,
+  "already_known": 104,
+  "pending_effort": 1,
+  "new_activities": [
+    "s7wohzGJaeSwGSFtor7ohv"
   ],
-  "status": "error"
+  "updated_activities": [],
+  "errors": [],
+  "status": "synced",
+  "skipped_no_id": 0
 }
