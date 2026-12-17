@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-17T10:43:38Z",
+  "timestamp": "2026-12-17T17:01:16Z",
   "connectivity": {
     "ok": true,
     "detail": "200"
   },
   "total_on_tredict": 171,
   "skipped_non_running": 65,
-  "already_known": 104,
-  "pending_effort": 2,
+  "already_known": 105,
+  "pending_effort": 1,
   "new_activities": [],
   "updated_activities": [],
   "errors": [],
