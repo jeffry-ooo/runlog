@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T15:43:11Z",
+  "timestamp": "2026-12-31T15:55:36Z",
   "results": [
     {
       "endpoint": "/api/v2/activities",
@@ -109,9 +109,9 @@
     {
       "endpoint": "/api/mcp/v2/activityList",
       "auth": "Bearer",
-      "status": 401,
+      "status": 429,
       "success": false,
-      "response_preview": "Please log into the Tredict web app to automatically reactivate this token. Personal API tokens need a real human from time to time in the GUI to stay alive."
+      "response_preview": "Please log into the Tredict web app to automatically reactivate this token. Personal API tokens need a real human from time to time in the GUI to stay alive. Retry earliest in 15 seconds with an activ"
     },
     {
       "endpoint": "/api/mcp/v2/activityList",
